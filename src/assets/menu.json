@@ -1,0 +1,23 @@
+[
+    {
+        "name": "Ebba's Specialare",
+        "kCal": 600,
+        "lactose": true,
+        "gluten": true,
+        "img": "/img/hamburgare 1.jpeg"
+    },
+    {
+        "name": "Ebba's Spicy Chicken",
+        "kCal": 500,
+        "lactose": true,
+        "gluten": true,
+        "img": "/img/hamburgare 2.jpg"
+    },
+    {
+        "name": "Ebba's Halloumi",
+        "kCal": 400,
+        "lactose": true,
+        "gluten": true,
+        "img": "/img/hamburgare 3.jpg"
+    }
+]

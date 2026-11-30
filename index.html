@@ -1,114 +1,13 @@
-<!DOCTYPE HTML>
+<!DOCTYPE html>
 <html lang="en">
-   <head>
-       <title>Ebbas hamburgeria order page</title>
-       <meta charset="utf-8"/>
-       <link rel="stylesheet" type="text/css" href="/css/style.css"> 
-   </head>
-   <body>
-        <header>
-            <img src="/img/PURPLE.jpg">
-            <h1>Välkommen till Ebba's Hamburgeria</h1>
-           
-        </header>
-        <main>
-            <section id="hamburgare">
-                <h2>Välj hamburgare</h2>
-                <p>Här väljer du en av våra goda hamburgare</p>
-                <div class="wrapper">  
-                <div>
-                    <h3>Ebba's specialare</h3>
-                    <img src="/img/hamburgare 1.jpeg" style="width:200px;">
-                    <ul>
-                        <li>Pris: 150 kr</li>
-                        <li>Serveras med pommes</li>
-                        <li><span class="obsingredients">Innehåller laktos</span></li>
-                        <li><span class="obsingredients">Innehåller gluten</span></li>
-                    </ul>
-                </div>
-                 <div>
-                    <h3>Ebba's Spicy Chicken</h3>
-                    <img src="/img/hamburgare 2.jpg" style="width:200px;">
-                    <ul>
-                        <li>Pris: 170 kr</li>
-                        <li>Serveras med pommes</li>
-                        <li><span class="obsingredients">Innehåller laktos</span></li>
-                        <li><span class="obsingredients">Innehåller gluten</span></li>
-                    </ul>
-                </div>
-                 <div>
-                    <h3>Ebba's Halloumi</h3>
-                    <img src="/img/hamburgare 3.jpg" style="width:200px;">
-                    <ul>
-                        <li>Pris: 130 kr</li>
-                        <li>Serveras med pommes</li>
-                        <li>Vegetarisk</li>
-                        <li><span class="obsingredients">Innehåller laktos</span></li>
-                        <li><span class="obsingredients">Innehåller gluten</span></li>
-                    </ul>
-                </div>
-                </div>
-
-            </section>
-
-            <section id="information">
-                <h2>Kundinformation</h2>
-                <p>Fyll i dina uppgifter nedan</p>
-                <form>
-                   
-                        <legend>Leveransinformation</legend>
-                        <p>
-                            <label for="Förnamn">Fullständigt namn:</label><br>
-                            <input type="text" id="För- och eftersnamn" name="fn" required="required" placeholder="För- och efternamn">
-                        </p>
-                        <p><label for="Email">Email:</label><br>
-                        <input type="email" id="Email" name="Email" required="required" placeholder="Email">
-                    </p>
-                    <p>
-                        <label for="Gatuadress">Gatuadress:</label><br>
-                        <input type="text" id="Gatuadress" name="Gatuadress" required="required" placeholder="Gatuadress">
-                    </p>
-                    <p>
-                        <label for="Husnummer">Husnummer:</label><br>
-                        <input type="text" id="Husnummer" name="Husnummer" required="required" placeholder="Husnummer">
-                    </p>
-                
-
-                    <p> 
-                        <label for="Betalningsalternativ">Betalningsalternativ:</label><br>
-                        <select id="Betalningsalternativ" name="Betalningsalternativ">
-                            <option value="Kort">Kort</option>
-                            <option selected="selected" value="Swish">Swish</option>
-                            <option value="Kontant">Kontant</option>
-                            <option value="Apple Pay">Apple Pay</option>
-                        </select>
-                    
-                    </p>
-
-
-
-                    <p>
-                    <label for="Kön">Kön:</label><br>
-                    <input type="radio" id="Kvinna" name="kon" value="Kvinna">
-                    <label for="Kvinna">Kvinna</label><br>
-                    <input type="radio" id="Man" name="kon" value="Man">
-                    <label for="Man">Man</label><br>
-                    <input type="radio" id="Vill ej uppge" name="kon" value="Vill ej uppge", checked="checked">
-                    <label for="Vill ej uppge">Vill ej uppge</label><br>
-                    </p>
-
-                </form>
-
-                <button type="submit">
-                        <img src="/img/matleverans.png" style="width:30px;">
-                        Beställ
-                    </button>
-                    
-            </section>
-        </main>
-        <hr>
-        <footer>
-            <p>&copy; 2026 Ebba's Hamburgeria </p>
-        </footer>
-   </body>
+  <head>
+    <meta charset="UTF-8">
+    <link rel="icon" href="/favicon.ico">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Burgers</title>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
 </html>
